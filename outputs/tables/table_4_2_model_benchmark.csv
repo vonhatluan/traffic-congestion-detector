@@ -1,0 +1,5 @@
+Model,Accuracy (%),Precision Macro (%),Recall Macro (%),F1-Score Macro (%),F1-Score Weighted (%),Latency (ms/frame),Throughput (FPS)
+Baseline (Texture+SVM),100.0,100.0,100.0,100.0,100.0,0.01,10000.0
+Motion-Only (OpticalFlow+LGBM),99.4,99.45,99.31,99.37,99.4,10.2,98.1
+Spatial-Only (ResNet-18),95.81,95.76,96.11,95.67,95.82,27.16,36.8
+Proposed Spatio-Temporal Fusion,100.0,100.0,100.0,100.0,100.0,4.23,236.2

@@ -1,0 +1,6 @@
+Model,Architecture,mAP@0.5 (%),Precision@0.25 (%),Recall@0.25 (%),Latency (ms/frame),Speed (FPS),Size (MB),Params (M),Avg Vehicles/Frame
+YOLOv8n,One-Stage Anchor-Free,49.32,73.33,28.95,43.64,22.92,6.2,3.16,12.6
+YOLOv9t,One-Stage Anchor-Free,49.88,70.97,28.95,64.48,15.51,4.7,2.13,11.6
+YOLOv10n (NMS-Free),One-Stage Anchor-Free,46.06,71.43,26.32,42.23,23.68,5.6,2.78,9.2
+Faster R-CNN (MV3-FPN),Two-Stage RPN,48.7,45.83,28.95,596.81,1.68,74.2,19.39,32.1
+SSD (SSDLite-MV3),One-Stage Anchor,40.75,60.87,18.42,82.81,12.08,13.4,3.44,0.0

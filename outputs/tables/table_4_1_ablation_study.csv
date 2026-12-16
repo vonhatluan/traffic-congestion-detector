@@ -1,0 +1,5 @@
+Modality Configuration,Feature Dim,Accuracy (%),F1-Score (%),Delta Acc vs Base
+Baseline (Texture & GMM Density + SVM),8,100.0,100.0,+0.00%
+Temporal Only (Dense Optical Flow Features),16,99.4,99.37,+-0.60%
+Spatial Only (ResNet-18 Deep Embedding),128,95.81,95.67,+-4.19%
+Proposed Full Spatio-Temporal Fusion,152,100.0,100.0,+0.00%

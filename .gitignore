@@ -1,0 +1,13 @@
+# Python & training artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+catboost_info/
+outputs/annotated_output.mp4
+
+# Virtual environments & OS files
+.venv/
+venv/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+Model,bicycle,motorcycle,car,bus,truck
+YOLOv8n,27.78,88.5,23.43,66.67,40.24
+YOLOv9t,27.78,96.67,23.53,71.43,30.0
+YOLOv10n (NMS-Free),16.67,76.0,22.15,71.43,44.05
+Faster R-CNN (MV3-FPN),25.79,100.0,11.58,71.43,34.72
+SSD (SSDLite-MV3),16.67,100.0,5.53,71.43,10.12

@@ -1,0 +1,4 @@
+Environmental Condition,Sample Count,ResNet-18 Acc (%),Optical Flow Acc (%),Proposed Fusion Acc (%)
+Clear / Sunny Daylight,77,93.51,100.0,100.0
+Rain / Wet Road Refl.,43,95.35,97.67,100.0
+Night / Headlight Glare,47,100.0,100.0,100.0
